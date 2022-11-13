@@ -1,4 +1,4 @@
-## Welcome to the libft wiki!
+## 📚 Welcome to the libft wiki!
 
 ### Introduction
 Libft is the first project of 42 Lisbon curriculum. The challenge is to create your first C library, with consists of recreations of already implemented functions and a few original additions too.
