@@ -1,6 +1,6 @@
-## Testing your code
+## 🧪 Testing your code
 
-After creating your functions, you should test them to see if they are behaving as expected. You can create your own tester, but bellow i'll recomend a few testers i've used during the development of my project.
+After creating your functions, you should test them to see if they are behaving as expected. You can (and maybe you should, but I'm not the boss of you) create your own testers, but bellow i'll recomend a few testers i've used during the development of **my** project.
 
 ### Resources
 
